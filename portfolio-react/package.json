@@ -3,6 +3,8 @@
     "version": "0.1.0",
     "private": true,
     "dependencies": {
+        "@hugeicons/core-free-icons": "^4.5.0",
+        "@hugeicons/react": "^1.1.11",
         "animejs": "^4.0.1",
         "bootstrap": "^5.2.3",
         "framer-motion": "^12.38.0",

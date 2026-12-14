@@ -11,6 +11,8 @@ import CRS1 from "./assets/images/projects/CRS1.png";
 import CRS2 from "./assets/images/projects/CRS2.png";
 import GA1 from "./assets/images/projects/GA1.png";
 import GA2 from "./assets/images/projects/GA2.png";
+import chesscomlogo from "./assets/images/chesscom.png";
+
 const logotext = "Ayush Saklani";
 
 const images = {
@@ -73,7 +75,7 @@ const logos = {
     "scikitlearn": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg",
     "tensorflow": "https://devicon-website.vercel.app/api/tensorflow/original.svg",
     "leetcode": "https://upload.wikimedia.org/wikipedia/commons/8/8e/LeetCode_Logo_1.png",
-    "chess.com": "https://play-lh.googleusercontent.com/A3MvSm0eEVCkHQP9rUE1Cl3ju90CqCjTxcQqt4tBDzEMT7RWixWBCFgT7mIcN0hk2Q",
+    "chess.com": chesscomlogo,
     "pikachu": "https://64.media.tumblr.com/c3becd2c993f457fac2cd7b3bd53538d/tumblr_mivect2TMc1rfjowdo1_r1_500.gifv",
     "pikachu2": "https://i.pinimg.com/originals/ab/be/28/abbe28a943ed44fcd98452687f7c46c9.gif",
     "nextjs": "https://devicon-website.vercel.app/api/nextjs/original-wordmark.svg?color=%23FFFFFF",

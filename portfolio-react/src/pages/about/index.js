@@ -12,6 +12,7 @@ import {
     Interests,
     images
 } from "../../content_option";
+import MagicBento from "../../components/MagicBento";
 
 export const About = () => {
     return (
@@ -28,6 +29,22 @@ export const About = () => {
                         <hr className="my-4 ml-0 text-left" />
                     </Col>
                 </Row>
+                {/* <MagicBento
+                    columns={4}
+                    rowHeight={170}
+                    gap={11}
+                    radius={20}
+                    enableBorderGlow
+                    enableSpotlight={false}
+                    spotlightRadius={220}
+                    clickEffect = {true}
+                    enableStars = {true}
+                    particleCount={24}
+                    enableTilt={false}
+                    enableMagnetism={false}
+                    textAutoHide
+                    intro
+                /> */}
                 <Row className="mb-5 bg-[#25252549] py-2" >
                     <img src={images.my_photo2} className="col-xl-4 col-lg-7 py-2" style={{ objectFit: "contain" }} alt="Me" />
                     <div className="col-xl-8 col-lg-5 row py-3">
