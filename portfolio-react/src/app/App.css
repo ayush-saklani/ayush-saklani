@@ -34,7 +34,7 @@
     transition: all 400ms ease-out;
 }
 
-@media (min-width: 1400px) {
+@media (min-width: 1200px) {
     .container,
     .container-lg,
     .container-md,

@@ -106,7 +106,7 @@ const StyledWrapper = styled.div`
     background-color: var(--text-color);
 }
 
-@media only screen and (max-width: 1400px) {
+@media only screen and (max-width: 1200px) {
     .stick_follow_icon {
         width: unset;
         height: unset;

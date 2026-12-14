@@ -57,7 +57,7 @@ export const Resume = () => {
     }
     return (
         <HelmetProvider>
-            <Container className="About-header pb-5">
+            <Container className="About-header pb-5 px-5">
                 <Helmet>
                     <meta charSet="utf-8" />
                     <title> Resume | {meta.title} </title>
