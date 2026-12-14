@@ -104,7 +104,7 @@ const dataabout = {
 };
 const socialprofils = {
     email: "mailto:ayushsaklani04@gmail.com",
-    resume: "https://drive.google.com/file/d/1P19ZjsTnijLNGqMcC-zAqkJNr-jiEwDT/view?usp=sharing",
+    resume: "https://drive.google.com/file/d/1FyKb8L1X72sWmJNxlWVsDdVvPsAhpt5c/preview",
     github: "https://github.com/ayush-saklani/",
     linkedin: "https://www.linkedin.com/in/ayush-saklani/",
     instagram: "https://www.instagram.com/ayush_saklanii/",

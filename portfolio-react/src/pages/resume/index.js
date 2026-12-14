@@ -77,6 +77,16 @@ export const Resume = () => {
                     {socialprofils.email && <a href={socialprofils.email} target="_blank" rel="noopener noreferrer"><TfiEmail /></a>}
                     {socialprofils.resume && <a href={socialprofils.resume} target="_blank" rel="noopener noreferrer"><TbFileCv /></a>}
                 </h2>
+                {/* <div className="w-full flex justify-center py-3">
+                    <div className="w-full max-w-[850px] p-2 bg-[#1d1e1f] rounded-md">
+                        <iframe
+                            className="block w-full aspect-[210/297] rounded-sm border-0"
+                            src={socialprofils.resume}
+                            title="Ayush Saklani - Resume"
+                            loading="lazy"
+                        />
+                    </div>
+                </div> */}
                 {
                     <div className="py-3">
                         <h1 className="text-3xl md:text-4xl font-bold my-1">Experience</h1>
