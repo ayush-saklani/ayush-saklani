@@ -12,7 +12,7 @@ import {
     Interests,
     images
 } from "../../content_option";
-import MagicBento from "../../components/MagicBento";
+// import MagicBento from "../../components/MagicBento";
 
 export const About = () => {
     return (
