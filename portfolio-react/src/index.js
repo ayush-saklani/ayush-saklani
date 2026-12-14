@@ -4,6 +4,7 @@ import App from './app/App';
 import './index.css';
 import SplashCursor from './effects/SplashCursor';
 import Particles from './effects/Particles';
+// import NeonGlyphs from './effects/NeonGlyphs';
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
@@ -30,6 +31,32 @@ root.render(
                 objectFit: "cover",
             }}
         >
+            {/* <NeonGlyphs
+                colors={["#a6f3fa", "#ea6fe0", "#6fd6f7", "#d351b6", "#5aaef0", "#40ffaa", "#4079ff", "#ffd93d"]}
+                cellSize={16}
+                depth={12}
+                tilt={25}
+                turn={0}
+                perspective={60}
+                sway={0.5}
+                density={0.1}
+                speed={0.15}
+                trails={0.25}
+                glow={0.75}
+                scramble={0.5}
+                fade={0.75}
+                aberration={0.5}
+                mouseInteraction
+                burstOnClick
+                characters="ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#$%&*+=<>?!"
+                rotation={0}
+                flicker={0.5}
+                brightness={1}
+                variation={0}
+                opacity={1}
+                intro
+                lightMode={false}
+            /> */}
             <Particles
                 particleColors={['#ffffff', '#ffffff']}
                 particleCount={400}
