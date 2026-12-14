@@ -115,9 +115,9 @@ const socialprofils = {
 
 const dataabout2 = [
     { title: "Email", "data": "ayushsaklani04@gmail.com" },
-    { title: "City", "data": "Dehradun | Bengaluru" },
+    { title: "City", "data": "Dehradun | Chennai" },
     { title: "Degree", "data": "BTech CSE" },
-    { title: "Age", "data": "21" },
+    // { title: "Age", "data": "22" },
     { title: "Languages", data: "English, Hindi" },
     // { title: "Interests", data: "Programming, Web Development, Machine Learning" },
 ]
@@ -125,7 +125,7 @@ const dataabout2 = [
 const dataabout3 = [
     {
         title: "Problem solved",
-        data: 220,
+        data: 300,
         logo_link: logos["leetcode"],
         link: socialprofils.leetcode,
     },
