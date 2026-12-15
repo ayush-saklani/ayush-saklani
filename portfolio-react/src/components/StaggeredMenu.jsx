@@ -1,4 +1,4 @@
-import React, { useCallback, useLayoutEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
 import { Link } from 'react-router-dom';
 
@@ -22,6 +22,7 @@ export const StaggeredMenu = ({
 }) => {
   const [open, setOpen] = useState(false);
   const openRef = useRef(false);
+  const wrapperRef = useRef(null);
 
   const panelRef = useRef(null);
   const preLayersRef = useRef(null);
@@ -312,8 +313,22 @@ export const StaggeredMenu = ({
     animateText(target);
   }, [playOpen, playClose, animateIcon, animateColor, animateText, onMenuOpen, onMenuClose]);
 
+  useEffect(() => {
+    if (!open) return undefined;
+
+    const handleOutsideClick = event => {
+      if (wrapperRef.current && !wrapperRef.current.contains(event.target)) {
+        toggleMenu();
+      }
+    };
+
+    document.addEventListener('pointerdown', handleOutsideClick);
+    return () => document.removeEventListener('pointerdown', handleOutsideClick);
+  }, [open, toggleMenu]);
+
   return (
     <div
+      ref={wrapperRef}
       className={`sm-scope z-40 ${isFixed ? 'fixed top-0 left-0 w-screen h-screen overflow-hidden' : 'w-full h-full'}`}
     >
       <div
